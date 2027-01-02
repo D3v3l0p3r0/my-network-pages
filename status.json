@@ -1,0 +1,29 @@
+{
+  "updatedAt": "2027-01-02T20:54:36.574Z",
+  "count": 19,
+  "profileCount": 2,
+  "groups": {
+    "normal": {
+      "name": "Обычные",
+      "count": 15,
+      "updatedAt": "2027-01-02T20:54:36.574Z",
+      "lastAttemptSucceeded": true,
+      "whitelistVerifiedLocally": false
+    },
+    "whitelist": {
+      "name": "Белые списки",
+      "count": 4,
+      "updatedAt": "2027-01-02T20:54:36.574Z",
+      "lastAttemptSucceeded": true,
+      "whitelistVerifiedLocally": false
+    }
+  },
+  "candidates": 1305,
+  "sourceFailures": 1,
+  "check": "HTTPS 204 through Xray; whitelist classification is source-declared, not verified from a restricted carrier",
+  "lastBuildAt": "2027-01-02T20:54:36.809Z",
+  "lastAttemptAt": "2027-01-02T20:54:36.809Z",
+  "lastAttemptSucceeded": true,
+  "profileVersion": 3,
+  "profileBuiltAt": "2027-01-02T20:54:36.809Z"
+}
